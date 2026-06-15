@@ -71,7 +71,7 @@
       </div>
 
       <!-- Title -->
-      <h3 class="font-heading text-base lg:text-lg tracking-brand text-base-content line-clamp-2">
+      <h3 class="font-heading text-sm lg:text-base tracking-brand text-base-content leading-snug">
         {{ episode.title }}
       </h3>
 

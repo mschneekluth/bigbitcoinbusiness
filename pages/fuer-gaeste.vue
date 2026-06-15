@@ -164,7 +164,7 @@
                 {{ interview.guest }}
               </p>
               <h3
-                class="font-heading text-sm tracking-brand text-base-content line-clamp-2"
+                class="font-heading text-sm tracking-brand text-base-content leading-snug"
               >
                 {{ interview.title }}
               </h3>
