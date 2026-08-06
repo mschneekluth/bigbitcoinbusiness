@@ -359,15 +359,28 @@ const guestTypes = [
 
 const guestInterviews = reactive([
   {
-    youtubeId: "8D9jd8qM8_8",
-    title: "Interview mit der Kryptobetrugshilfe",
-    guest: "Timo Züfle und Dr. Marc Maisch",
+    youtubeId: "H8JKOffoam8",
+    title: "Wird Bitcoin eine KI-Deflation überleben?",
+    guest: "Dr. Alex von Frankenberg",
+    playing: false,
+  },
+  {
+    youtubeId: "jxAHjs0uTvQ",
+    title: "Krypto-Steueränderungen 2027: Was Privatanleger wissen müssen",
+    guest: "Georg Brameshuber",
     playing: false,
   },
   {
     youtubeId: "0JuD1oqLaqs",
-    title: "Bitcoin & Banken: Interview mit der Volksbank Mittlerer Schwarzwald",
+    title:
+      "Bitcoin & Banken: Interview mit der Volksbank Mittlerer Schwarzwald",
     guest: "Sebastian Steiner",
+    playing: false,
+  },
+  {
+    youtubeId: "8D9jd8qM8_8",
+    title: "Interview mit der Kryptobetrugshilfe",
+    guest: "Timo Züfle und Dr. Marc Maisch",
     playing: false,
   },
 ]);
