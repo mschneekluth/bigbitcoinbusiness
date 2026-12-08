@@ -1,5 +1,17 @@
 <template>
   <footer class="bg-base-200 border-t border-base-300/60 mt-auto">
+    <!-- Newsletter-Band (nicht auf der Newsletter-Seite selbst) -->
+    <div v-if="route.path !== '/newsletter'" class="border-b border-base-300/40">
+      <div class="section-container py-10 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-center">
+        <div>
+          <p class="eyebrow mb-2">Der BBB-Newsletter</p>
+          <p class="text-lg font-bold text-base-content">3 Perspektiven. 1 Mail pro Woche.</p>
+          <p class="text-sm text-base-content/50 mt-1">Kostenlos, ohne Hype, jederzeit abmeldbar.</p>
+        </div>
+        <NewsletterSignup variant="compact" placement="footer" hide-header />
+      </div>
+    </div>
+
     <div class="section-container py-14 lg:py-20">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
 
@@ -90,4 +102,6 @@
 
 <script setup lang="ts">
 import { navItems } from '~/data/navigation'
+
+const route = useRoute()
 </script>

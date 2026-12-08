@@ -3,4 +3,5 @@ export const navItems = [
   { label: 'Hosts', to: '/hosts' },
   { label: 'Episoden', to: '/episoden' },
   { label: 'Gäste', to: '/fuer-gaeste' },
+  { label: 'Newsletter', to: '/newsletter' },
 ]

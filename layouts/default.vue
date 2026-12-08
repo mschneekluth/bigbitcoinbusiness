@@ -10,8 +10,10 @@
 
 <script setup lang="ts">
 const { initTheme } = useTheme()
+const { captureRef } = useNewsletterSource()
 
 onMounted(() => {
   initTheme()
+  captureRef()
 })
 </script>

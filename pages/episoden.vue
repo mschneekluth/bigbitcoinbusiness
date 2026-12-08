@@ -113,6 +113,18 @@
         </div>
       </div>
     </section>
+
+    <!-- Newsletter -->
+    <section class="pb-20 md:pb-28 bg-base-100">
+      <div class="section-container">
+        <NewsletterSignup
+          placement="episoden"
+          eyebrow="Keine Folge verpassen"
+          title="Neue Folgen direkt ins Postfach"
+          text="Einmal pro Woche: neue Episoden plus das Beste aus den Kanälen von Alex, Robert und Marco. Kostenlos."
+        />
+      </div>
+    </section>
   </div>
 </template>
 
