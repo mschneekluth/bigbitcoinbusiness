@@ -12,6 +12,14 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  runtimeConfig: {
+    public: {
+      // Newsletter-Anmeldung freischalten: in Netlify NUXT_PUBLIC_NEWSLETTER_LIVE=true setzen
+      // und neu bauen. Bis dahin zeigen alle Formulare "Coming Soon".
+      newsletterLive: false,
+    },
+  },
+
   tailwindcss: {
     cssPath: '~/assets/css/main.css',
   },

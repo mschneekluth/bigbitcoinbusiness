@@ -230,6 +230,13 @@
       </div>
     </section>
 
+    <!-- ─── NEWSLETTER ─────────────────────────────────────── -->
+    <section class="pt-20 md:pt-28 lg:pt-32 bg-base-100">
+      <div class="section-container">
+        <NewsletterSignup placement="startseite" />
+      </div>
+    </section>
+
     <!-- ─── SPONSOR CTA ────────────────────────────────────── -->
     <section class="section-py bg-base-100">
       <div class="section-container">
